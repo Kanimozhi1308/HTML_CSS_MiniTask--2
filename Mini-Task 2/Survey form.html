@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 p-6">
+  <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8">
+ 
+    
+    <!-- Name -->
+    <div class="mb-4">
+      <label class="block font-semibold required">Name <span class="text-red-500">*</span></label>
+      <div class="flex gap-4 mt-2">
+        <input type="text" placeholder="First" class="w-1/2 border p-2 rounded-md" required>
+        <input type="text" placeholder="Last" class="w-1/2 border p-2 rounded-md" required>
+      </div>
+    </div>
+    
+    <!-- Email -->
+    <div class="mb-4">
+      <label class="block font-semibold">Email <span class="text-red-500">*</span></label>
+      <input type="email" class="w-full border p-2 rounded-md mt-2" required>
+    </div>
+    
+    <!-- Experience Rating -->
+    <div class="mb-6">
+  <label class="block font-semibold mb-2">
+    Your Experience <span class="text-red-500">*</span>
+  </label>
+  <div class="flex flex-row-reverse justify-end space-x-1 space-x-reverse">
+    <input type="radio" id="star5" name="experience" value="5" class="hidden peer" required>
+    <label for="star5" class="cursor-pointer text-2xl text-gray-400 peer-checked:text-yellow-500 hover:text-yellow-500">★</label>
+
+    <input type="radio" id="star4" name="experience" value="4" class="hidden peer" required>
+    <label for="star4" class="cursor-pointer text-2xl text-gray-400 peer-checked:text-yellow-500 hover:text-yellow-500">★</label>
+
+    <input type="radio" id="star3" name="experience" value="3" class="hidden peer" required>
+    <label for="star3" class="cursor-pointer text-2xl text-gray-400 peer-checked:text-yellow-500 hover:text-yellow-500">★</label>
+
+    <input type="radio" id="star2" name="experience" value="2" class="hidden peer" required>
+    <label for="star2" class="cursor-pointer text-2xl text-gray-400 peer-checked:text-yellow-500 hover:text-yellow-500">★</label>
+
+    <input type="radio" id="star1" name="experience" value="1" class="hidden peer" required>
+    <label for="star1" class="cursor-pointer text-2xl text-gray-400 peer-checked:text-yellow-500 hover:text-yellow-500">★</label>
+  </div>
+  <p class="text-gray-600 text-sm mt-1">Overall, how would you rate your experience with us?</p>
+</div>
+
+    <!-- Satisfaction Table -->
+    <div class="mb-4">
+      <label class="block font-semibold">How satisfied are you with <span class="text-red-500">*</span></label>
+      <table class="w-full text-center mt-2 border-collapse">
+        <thead>
+          <tr class="text-sm text-gray-600">
+            <th class="p-2"></th>
+            <th class="p-2">Very Unsatisfied</th>
+            <th class="p-2">Unsatisfied</th>
+            <th class="p-2">Neutral</th>
+            <th class="p-2">Satisfied</th>
+            <th class="p-2">Very Satisfied</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm">
+          <tr class="border-t">
+            <td class="p-2 text-left">Purchase</td>
+            <td><input type="radio" name="purchase"></td>
+            <td><input type="radio" name="purchase"></td>
+            <td><input type="radio" name="purchase"></td>
+            <td><input type="radio" name="purchase"></td>
+            <td><input type="radio" name="purchase"></td>
+          </tr>
+          <tr class="border-t">
+            <td class="p-2 text-left">Service</td>
+            <td><input type="radio" name="service"></td>
+            <td><input type="radio" name="service"></td>
+            <td><input type="radio" name="service"></td>
+            <td><input type="radio" name="service"></td>
+            <td><input type="radio" name="service"></td>
+          </tr>
+          <tr class="border-t">
+            <td class="p-2 text-left">Company Overall</td>
+            <td><input type="radio" name="company"></td>
+            <td><input type="radio" name="company"></td>
+            <td><input type="radio" name="company"></td>
+            <td><input type="radio" name="company"></td>
+            <td><input type="radio" name="company"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Likelihood Table -->
+    <div class="container mb-4">
+      <label class="block font-semibold">How likely are you to <span class="text-red-500">*</span></label>
+      <table class="w-full text-center mt-2 border-collapse">
+        <thead>
+          <tr class="text-sm text-gray-600">
+            <th class="p-2"></th>
+            <th class="p-2">Very Unlikely</th>
+            <th class="p-2">Unlikely</th>
+            <th class="p-2">Neutral</th>
+            <th class="p-2">Likely</th>
+            <th class="p-2">Very Likely</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm">
+          <tr class="border-t">
+            <td class="p-2 text-left">Buy from us again</td>
+            <td><input type="radio" name="buy"></td>
+            <td><input type="radio" name="buy"></td>
+            <td><input type="radio" name="buy"></td>
+            <td><input type="radio" name="buy"></td>
+            <td><input type="radio" name="buy"></td>
+          </tr>
+          <tr class="border-t">
+            <td class="p-2 text-left">Recommend our product to others</td>
+            <td><input type="radio" name="product"></td>
+            <td><input type="radio" name="product"></td>
+            <td><input type="radio" name="product"></td>
+            <td><input type="radio" name="product"></td>
+            <td><input type="radio" name="product"></td>
+          </tr>
+          <tr class="border-t">
+            <td class="p-2 text-left">Recommend our company to others</td>
+            <td><input type="radio" name="companyRec"></td>
+            <td><input type="radio" name="companyRec"></td>
+            <td><input type="radio" name="companyRec"></td>
+            <td><input type="radio" name="companyRec"></td>
+            <td><input type="radio" name="companyRec"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Comments -->
+    <div class="mb-4">
+      <label class="block font-semibold">Additional comments or suggestions</label>
+      <textarea rows="4" class="w-full border p-2 rounded-md mt-2"></textarea>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Submit</button>
+  </div>
+</body>
+</html>
